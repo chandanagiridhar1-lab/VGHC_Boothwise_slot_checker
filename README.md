@@ -10,7 +10,7 @@
 ## Setup Steps
 1. Download or clone this repository.
 2. Open PowerShell or Command Prompt in the project folder:
-	`C:\Users\chand\Downloads\vGHC-Slot-Checker-main`
+	`C:\Users\User\Downloads\vGHC-Slot-Checker-main`
 3. Install dependencies:
 	```powershell
 	npm install puppeteer
