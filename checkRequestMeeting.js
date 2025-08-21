@@ -261,8 +261,8 @@ async function checkSlots() {
       }
     }
 
-    if (enabledSlots.length >= 1) {
-      console.log(`🚨🚨🚨 At least 1 company has enabled slots! Total: ${enabledSlots.length} 🚨🚨🚨`);
+    if (enabledSlots.length >= 2) {
+      console.log(`🚨🚨🚨 At least 2 companies have enabled slots! Total: ${enabledSlots.length} 🚨🚨🚨`);
       // Play sound and log errors for troubleshooting
       const soundPath = 'C:\\Windows\\Media\\chimes.wav'; // Use default Windows sound for testing
       require('child_process').exec(`powershell -c \"(New-Object Media.SoundPlayer '${soundPath}').PlaySync()\"`, (error, stdout, stderr) => {
